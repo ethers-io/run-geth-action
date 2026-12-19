@@ -11,7 +11,7 @@ runs:
       shell: bash
     - run: sudo apt-get update
       shell: bash
-    - run: sudo apt-get install ethereum
+    - run: sudo apt-get install -y geth
       shell: bash
     - run: mkdir -p ./blockchain
       shell: bash
